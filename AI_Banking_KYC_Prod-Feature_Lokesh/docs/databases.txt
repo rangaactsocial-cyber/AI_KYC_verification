@@ -1,0 +1,28 @@
+kyc_records:
+
+
+ id | user_id | filename | file_path | content_type | file_size | doc_type | status | extracted | created_at
+----+---------+----------+-----------+--------------+-----------+----------+--------+-----------+------------
+
+
+
+users:
+
+id | username | password_hash | email | gender | dob | phone | is_admin 
+----+----------+---------------+-------+--------+-----+-------+----------
+(0 rows)
+
+
+audit_logs:
+
+ id | action | user_id | kyc_id | timestamp 
+----+--------+---------+--------+-----------
+(0 rows)
+
+
+model info:
+
+MODEL_NAME = "azure/genailab-maas-gpt-4o"   # vision-capable model
+API_KEY = "sk-FNkll2S7e5JRdhqwT_VjSg"                   # replace with your API key
+ENDPOINT = "https://genailab.tcs.in" # replace with your endpoint
+CHAT_COMPLETIONS_PATH = "/chat/completions"
